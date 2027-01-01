@@ -1,3 +1,9 @@
+## [3.0.19](https://github.com/oclif/plugin-version/compare/3.0.18...3.0.19) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** bump js-yaml from 4.3.2 to 4.3.3 ([#957](https://github.com/oclif/plugin-version/issues/957)) ([ae4485e](https://github.com/oclif/plugin-version/commit/ae4485e0a244e31096f7d8b7dca6ba45e456e46e))
+
 ## [3.0.18](https://github.com/oclif/plugin-version/compare/3.0.17...3.0.18) (2027-01-01)
 
 ### Bug Fixes
