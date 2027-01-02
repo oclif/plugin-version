@@ -1,3 +1,9 @@
+## [3.0.20](https://github.com/oclif/plugin-version/compare/3.0.19...3.0.20) (2027-01-02)
+
+### Bug Fixes
+
+- **deps:** bump @oclif/core from 5.1.18 to 5.1.20 ([#958](https://github.com/oclif/plugin-version/issues/958)) ([ddc651f](https://github.com/oclif/plugin-version/commit/ddc651f1379eb9899ad0595f80381878001b546b))
+
 ## [3.0.19](https://github.com/oclif/plugin-version/compare/3.0.18...3.0.19) (2027-01-01)
 
 ### Bug Fixes
